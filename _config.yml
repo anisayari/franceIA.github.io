@@ -15,10 +15,13 @@
 # in the templates via {{ site.myvariable }}.
 title: France IA
 email: contact@defendintelligence.com
-description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+lang: fr
+description: >-
+  Des exemples en français pour comprendre comment évaluer les prédictions
+  d’un modèle d’intelligence artificielle.
+header_pages:
+  - guide.md
+  - about.md
 twitter_username: franceIA_fr
 github_username:  anisayari
 
@@ -40,6 +43,7 @@ plugins:
 #   - vendor/gems/
 #   - vendor/ruby/
 
-domain: franceIA.github.io       # if you want to force HTTPS, specify the domain without the http at the start, e.g. example.com
-url: https://franceIA.github.io  # the base hostname and protocol for your site, e.g. http://example.com
-baseurl: /franceIA.github.io/      # place folder name if the site is served in a subfolder
+# Adresse par défaut du projet GitHub Pages. Pour un domaine personnalisé,
+# adapter url et mettre baseurl à "" si le site est servi à la racine.
+url: https://anisayari.github.io
+baseurl: /franceIA.github.io

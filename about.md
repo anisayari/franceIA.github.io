@@ -1,18 +1,16 @@
 ---
 layout: page
-title: About
+title: À propos
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+France IA propose des exemples en français pour comprendre les résultats
+d’un modèle d’intelligence artificielle. Les nombres du
+[guide d’évaluation]({{ '/guide/' | relative_url }}) sont fictifs et permettent
+de vérifier chaque calcul sans logiciel.
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+Pour refaire l’exercice en Python, la
+[documentation de scikit-learn sur les métriques de classification](https://scikit-learn.org/stable/modules/model_evaluation.html#classification-metrics)
+présente les fonctions correspondantes et leurs conventions de calcul.
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
-
-
-[jekyll-organization]: https://github.com/jekyll
+[Consulter les sources de France IA sur GitHub](https://github.com/anisayari/franceIA.github.io)
