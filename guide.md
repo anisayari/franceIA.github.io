@@ -43,6 +43,15 @@ Supposons qu’une fausse alerte coûte une minute et qu’une urgence manquée 
 coûte cinq. A fait perdre 10 × 5 = **50 minutes**. B fait perdre
 2 × 5 + 12 × 1 = **22 minutes**.
 
+## Et si les coûts changent ?
+
+Faites varier les durées sur le même lot de messages. Avec une minute par
+fausse alerte et une minute et demie par urgence manquée, les deux outils
+font perdre **15 minutes**. Quel outil choisiriez-vous si chaque fausse
+alerte demandait deux minutes de vérification ?
+
+{% include comparaison.html %}
+
 Avant de décider, refaites la comparaison sur un nouveau lot représentatif
 des messages à venir, distinct des exemples utilisés pour régler les outils.
 

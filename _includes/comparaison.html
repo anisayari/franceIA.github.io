@@ -1,0 +1,37 @@
+<fieldset id="comparaison" hidden>
+  <legend>Temps perdu sur les 1 000 messages</legend>
+  <label for="urgence">Par urgence manquée <strong aria-hidden="true" id="duree-urgence"></strong></label>
+  <input type="range" id="urgence" min="0" max="30" step="0.5" value="5">
+  <label for="alerte">Par fausse alerte <strong aria-hidden="true" id="duree-alerte"></strong></label>
+  <input type="range" id="alerte" min="0" max="30" step="0.5" value="1">
+  <output for="urgence alerte" aria-live="polite" aria-atomic="true">
+    Outil A <strong id="cout-a"></strong> · Outil B <strong id="cout-b"></strong>
+    <span id="conclusion"></span>
+  </output>
+  <button type="button" id="retablir">Reprendre l’exemple</button>
+</fieldset>
+<style>
+  #comparaison {
+    min-width: 0;
+    margin: 0 0 1.5em;
+    padding: 1em;
+    border: 1px solid #bacbd8;
+    border-radius: .5em;
+  }
+  #comparaison legend { padding: 0 .4em; font-weight: 600; }
+  #comparaison label, #comparaison output, #conclusion { display: block; }
+  #comparaison label strong { color: #15598a; white-space: nowrap; }
+  #comparaison input { width: 100%; margin: 0; min-height: 44px; accent-color: #15598a; }
+  #comparaison output { margin: .4em 0 1em; padding: .8em; background: #edf5fa; color: #122835; }
+  #comparaison button {
+    background: #15598a;
+    color: white;
+    padding: .6em 1em;
+    border: 0;
+    border-radius: .3em;
+    font: inherit;
+    cursor: pointer;
+  }
+  #comparaison :focus-visible { outline: 3px solid #9a4800; outline-offset: 3px; }
+</style>
+<script defer src="{{ '/assets/comparaison.js' | relative_url }}"></script>
